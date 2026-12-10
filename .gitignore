@@ -1,0 +1,27 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large local datasets (configure NIDS_DATASETS_DIR instead of committing raw CSVs)
+data/
+*.pcap
+*.parquet
+
+# Temporary scripts / scratch outputs
+_tmp_*.py
+*.tmp
+

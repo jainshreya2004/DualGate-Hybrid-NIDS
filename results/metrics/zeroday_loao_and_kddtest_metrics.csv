@@ -1,0 +1,8 @@
+Dataset,Withheld_ZeroDay,Samples,Pure_Supervised_Baseline_DR_Pct,Integrated_Total_Caught,Integrated_Detection_Rate_Pct
+UNSW-NB15,Shellcode,43,97.67,42,97.67
+UNSW-NB15,Worms,69,89.86,68,98.55
+UNSW-NB15,Backdoor,402,99.5,401,99.75
+NSL-KDD (Official KDDTest+),17 Unseen Attack Subtypes,3750,N/A (Naturally Unseen),2850,76.0
+CICIDS2017,FTP-Patator,1670,10.18,9,0.54
+CICIDS2017,PortScan,1684,0.12,1614,95.84
+CICIDS2017,DDoS,1683,16.1,1010,60.01
