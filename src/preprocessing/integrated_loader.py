@@ -85,11 +85,13 @@ def _apply_rare_categories(df: pd.DataFrame, cat_cols: list, top_maps: dict):
 def _clean_numeric_splits(dfs: list, numeric_cols: list, fit_df_idx=0):
     for df in dfs:
         for c in numeric_cols:
-            df[c] = pd.to_numeric(df[c], errors="coerce")
-        df[numeric_cols] = df[numeric_cols].replace([np.inf, -np.inf], np.nan)
+            s = pd.to_numeric(df[c], errors="coerce").astype(np.float32)
+            s[~np.isfinite(s)] = np.nan
+            df[c] = s
     medians = dfs[fit_df_idx][numeric_cols].median().fillna(0.0)
     for df in dfs:
-        df[numeric_cols] = df[numeric_cols].fillna(medians)
+        for c in numeric_cols:
+            df[c] = df[c].fillna(np.float32(medians[c]))
     return medians
 
 

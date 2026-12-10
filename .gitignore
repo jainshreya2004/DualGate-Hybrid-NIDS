@@ -21,7 +21,8 @@ data/
 *.pcap
 *.parquet
 
-# Temporary scripts / scratch outputs
+# Temporary scripts / scratch outputs & local demo model cache
 _tmp_*.py
 *.tmp
+.demo_cache/
 

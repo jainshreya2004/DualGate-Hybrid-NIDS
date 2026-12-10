@@ -33,6 +33,7 @@ integrated final project/
 ├── .gitignore
 ├── requirements.txt
 ├── README.md
+├── demo_app.py                        # Interactive Streamlit live security demo for viva / judge inspection
 ├── run_integrated_benchmark.py        # End-to-end training, ablation, LOAO zero-day & metrics runner
 ├── generate_plots.py                  # Generates 300 DPI figures from CSV benchmark outputs
 ├── src/
@@ -89,12 +90,18 @@ integrated final project/
    set NIDS_DATASETS_DIR=d:\Btechproject\DATASETS CSV  # Windows CMD
    ```
 
-3. **Run the complete benchmark & ablation suite**:
+3. **Launch the Live Interactive Security Demo (Recommended for Viva / Judge Demo)**:
+   ```bash
+   streamlit run demo_app.py
+   ```
+   Opens a local browser console letting you inspect individual unseen flows, Gate-1 detector Z-scores, Gate-2 confidence & entropy, Top-3 VAE feature clues, and live batch replay in real time.
+
+4. **Run the complete benchmark & ablation suite**:
    ```bash
    python run_integrated_benchmark.py
    ```
 
-4. **Regenerate publication plots** from `results/metrics/`:
+5. **Regenerate publication plots** from `results/metrics/`:
    ```bash
    python generate_plots.py
    ```
